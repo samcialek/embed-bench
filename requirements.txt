@@ -1,0 +1,8 @@
+numpy>=1.24
+pandas>=2.0
+openai>=1.0
+cohere>=4.0
+voyageai>=0.2
+sentence-transformers>=2.2
+faiss-cpu>=1.7
+python-dotenv
